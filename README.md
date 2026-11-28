@@ -80,7 +80,7 @@ permissions:
 jobs:
   ci:
     name: Laravel CI
-    uses: OWNER/devops-workflows/.github/workflows/laravel-ci.yml@v1
+    uses: OWNER/devops_workflo/.github/workflows/laravel-ci.yml@main
     with:
       php-version: '8.4'
       run-pint: true
@@ -106,7 +106,7 @@ permissions:
 jobs:
   ci:
     name: NestJS CI
-    uses: OWNER/devops-workflows/.github/workflows/nestjs-ci.yml@v1
+    uses: OWNER/devops_workflo/.github/workflows/nestjs-ci.yml@main
     with:
       node-version: '22'
 ```
